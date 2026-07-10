@@ -1,0 +1,2 @@
+"""Hospital operations analytics domain."""
+

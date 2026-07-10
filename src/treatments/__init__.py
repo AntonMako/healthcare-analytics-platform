@@ -1,0 +1,2 @@
+"""Treatment effectiveness analytics domain."""
+

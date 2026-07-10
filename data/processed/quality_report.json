@@ -1,0 +1,56 @@
+{
+  "patients": {
+    "table": "patients",
+    "rows": 2500,
+    "columns": 7,
+    "duplicate_rows": 0,
+    "missing_cells": 0,
+    "missing_by_column": {
+      "patient_id": 0,
+      "date_of_birth": 0,
+      "age": 0,
+      "gender": 0,
+      "region": 0,
+      "insurance": 0,
+      "chronic_conditions": 0
+    }
+  },
+  "admissions": {
+    "table": "admissions",
+    "rows": 6000,
+    "columns": 12,
+    "duplicate_rows": 0,
+    "missing_cells": 0,
+    "missing_by_column": {
+      "admission_id": 0,
+      "patient_id": 0,
+      "admission_date": 0,
+      "discharge_date": 0,
+      "department": 0,
+      "diagnosis": 0,
+      "emergency": 0,
+      "length_of_stay": 0,
+      "readmitted_30d": 0,
+      "mortality": 0,
+      "treatment_cost": 0,
+      "treatment_success": 0
+    }
+  },
+  "appointments": {
+    "table": "appointments",
+    "rows": 8000,
+    "columns": 8,
+    "duplicate_rows": 0,
+    "missing_cells": 0,
+    "missing_by_column": {
+      "appointment_id": 0,
+      "patient_id": 0,
+      "appointment_date": 0,
+      "department": 0,
+      "lead_time_days": 0,
+      "weekday": 0,
+      "no_show": 0,
+      "cancelled": 0
+    }
+  }
+}

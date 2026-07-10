@@ -1,0 +1,2 @@
+"""Appointment analytics domain."""
+

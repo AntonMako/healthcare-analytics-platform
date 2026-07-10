@@ -1,0 +1,14 @@
+app:
+  name: Healthcare Analytics Platform
+  version: 1.0.0
+  synthetic_seed: 42
+quality:
+  max_missing_ratio: 0.20
+  duplicate_key_threshold: 0
+model:
+  random_state: 42
+  test_size: 0.20
+  cv_folds: 5
+forecast:
+  horizon_days: 30
+

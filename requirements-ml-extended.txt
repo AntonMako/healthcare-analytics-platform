@@ -1,0 +1,8 @@
+-r requirements.txt
+# Optional enterprise benchmarking backends. The core platform runs without these.
+xgboost>=2.1,<4
+lightgbm>=4.5,<5
+catboost>=1.2,<2
+optuna>=4,<5
+prophet>=1.1,<2
+

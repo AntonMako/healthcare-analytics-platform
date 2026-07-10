@@ -1,0 +1,2 @@
+"""Patient analytics domain."""
+
